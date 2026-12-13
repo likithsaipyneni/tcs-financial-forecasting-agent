@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# Generated artefacts
+vectorstore/*
+!vectorstore/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Downloaded / licensed source documents (re-created by the collector)
+data/reports/*.pdf
+data/transcripts/*.pdf
+data/excel/*.json
+data/documents_manifest.json
